@@ -1,55 +1,57 @@
-# Hi, I’m Baran Çevik
+Hayır, öyle kopyalama. Benim girişim ve "Türkçesini de ister misin?" kısmı dahil olmuş.
 
-I am a technology professional focused on Microsoft Dynamics 365 and ERP systems. My main interest lies in enterprise business applications, system-based processes, and how digital transformation is shaping modern organizations.
-
-I am particularly interested in how end-to-end sales, order, and operational processes can be managed more efficiently through integrated systems. E-commerce and digital commerce operations, especially when connected with ERP-driven workflows, are also among my key areas of interest.
-
-In my work and learning journey, I focus not only on the technical side of systems, but also on understanding how business processes are designed and how technology creates real value within those processes. This helps me approach systems with a more practical and holistic perspective.
+Sadece şunu kopyala:
 
 ---
 
-## Focus Areas
+# Hi, I'm Baran Çevik
 
-* Microsoft Dynamics 365 and ERP ecosystem
-* Enterprise business applications
-* Business process analysis and design
-* Digital transformation and operations management
-* E-commerce and digital commerce processes
-* System integration and end-to-end process management
+I'm a Microsoft Dynamics 365 Commerce and Finance & Operations developer, building technical depth through hands-on projects while bringing 3+ years of real-world international e-commerce operations experience to the table.
 
----
+I manage international e-commerce operations at a company exporting decorative products to the US, UK, and Europe, running multichannel sales across Shopify, Amazon, Walmart, eBay, and Etsy. This gives me a practical, lived understanding of the exact business processes D365 Commerce is built to support: multichannel retail, inventory, pricing, order management, and logistics.
 
-## My Approach
-
-I see technology not just as a tool, but as a structure that solves real business problems. Because of this, I focus not only on what a system does, but also on why and how it does it.
-
-I prefer working with real-world scenarios, breaking processes into smaller parts, and evaluating new knowledge in practical business contexts.
+On the technical side, I develop D365 F&O projects covering Product Information Management, BOM/Kit structures, inventory and warehouse management, data models, and X++ development. I also build applications in C#, .NET, and SQL Server that simulate real-world business scenarios within the D365 ecosystem.
 
 ---
 
-## Interests
+## Tech Stack
 
-* Enterprise software architecture
-* ERP process design
-* Digital commerce infrastructures
-* Workflow optimization
-* Data-driven decision making
-* The intersection of business and technology
+| | |
+|---|---|
+| **ERP Platform** | Microsoft Dynamics 365 Finance & Operations, Commerce |
+| **Languages** | X++, C#, SQL Server, .NET |
+| **E-Commerce** | Shopify, Amazon, Walmart, eBay, Etsy |
+| **Tools** | Visual Studio, Azure DevOps, Power Platform |
 
 ---
 
-## Content & Sharing
+## What I Work On
 
-I treat learning and sharing as part of the same process. I occasionally write and share content on ERP, the Microsoft ecosystem, and digital transformation from a technical and analytical perspective.
+| | |
+|---|---|
+| **D365 F&O** | Product Information Management, BOM/Kit structures, inventory models, X++ development |
+| **D365 Commerce** | Multichannel retail processes, pricing, order and inventory flows |
+| **E-Commerce Ops** | End-to-end channel management across US, UK and European markets |
+| **Integration** | ERP and e-commerce process alignment and system-based workflow design |
+
+---
+
+## Where to Find My Work
+
+| | |
+|---|---|
+| **GitHub** | D365 F&O and C# projects simulating real-world business scenarios |
+| **LinkedIn** | Technical articles on D365, ERP, and e-commerce integration |
+| **Community** | Founder and manager of the Turkey D365 professional community on LinkedIn |
 
 ---
 
 ## Career Vision
 
-My goal is to deepen my expertise in ERP and enterprise business applications and to contribute to real-world projects that solve business problems. I aim to specialize further within the Microsoft Dynamics 365 ecosystem and take an active role in process design and digital transformation initiatives.
+My goal is to deepen my expertise in D365 Commerce and F&O and take an active role in projects that solve real business problems. I aim to specialize at the intersection of ERP systems and e-commerce operations, creating value in process design and system integration.
 
 ---
 
-## Let’s Connect
+## Let's Connect
 
-I am always open to connecting with professionals working in, learning about, or sharing insights in similar areas.
+I'm always open to connecting with professionals working in, learning about, or sharing insights in similar areas.
