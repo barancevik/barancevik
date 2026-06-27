@@ -15,7 +15,7 @@ On the technical side, I develop D365 F&O projects covering Product Information 
 | **ERP Platform** | Microsoft Dynamics 365 Finance & Operations, Commerce |
 | **Languages** | X++, C#, SQL Server, .NET |
 | **E-Commerce** | Shopify, Amazon, Walmart, eBay, Etsy |
-| **Tools** | Visual Studio, Azure DevOps, Power Platform |
+| **Tools** | Visual Studio, Power Platform |
 
 ---
 
